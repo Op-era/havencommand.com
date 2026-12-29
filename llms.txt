@@ -16,7 +16,7 @@ Haven Command LLC is an AI software company based in Fresno, California, founded
 ## Products
 
 - [D4Chess Club](https://d4chess.club): Chess coaching and play for club players. Premium is $5.99/month.
-- [TrustLoop AI](https://trustloopai.fyi): Missed call text back and AI answering for small service businesses. Public launch January 1, 2027.
+- [FrontDeskCovered](https://frontdeskcovered.com): Missed call text back and AI answering for small service businesses. Public launch January 1, 2027.
 - [ScriptForge](https://scriptforgeai.studio): Screenwriting software that keeps long stories consistent.
 - [Emoji Isle](https://emoji-isle.havencommand.com): A free browser multiplayer game about reconnecting a broken island.
 - [Tilt and Burn](https://tiltandburn.havencommand.com): A gravity glider racing game, free in the browser.
