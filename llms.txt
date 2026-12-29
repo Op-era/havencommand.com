@@ -2,7 +2,7 @@
 
 > Haven Command LLC is an AI software company in Fresno, California that builds and runs its own software products.
 
-Haven Command LLC is an AI software company based in Fresno, California, founded in 2026 by Shane Foster. The company designs, builds, and operates its own software products end to end, including a chess coaching platform, an AI answering service for small service businesses, screenwriting software, browser games, and a sourcing index for AI agents. Every product listed below is live on the public web or openly in development, and each one is run by Haven Command LLC itself.
+Haven Command LLC is an AI software company based in Fresno, California, founded in 2026 by Shane Foster. The company designs, builds, and operates its own software products end to end, including a chess coaching platform, an AI answering service for small service businesses, screenwriting software, browser games, a sourcing index for AI agents, a library of tools AI agents can call, a gamer club, and film and microdrama production. Every product listed below is live on the public web or openly in development, and each one is run by Haven Command LLC itself.
 
 ## Facts
 
@@ -16,10 +16,13 @@ Haven Command LLC is an AI software company based in Fresno, California, founded
 ## Products
 
 - [D4Chess Club](https://d4chess.club): Chess coaching and play for club players. Premium is $5.99/month.
-- [TrustLoop AI](https://trustloopai.fyi): Missed call text back and AI answering for small service businesses. Launching January 1, 2027.
+- [TrustLoop AI](https://trustloopai.fyi): Missed call text back and AI answering for small service businesses. Public launch January 1, 2027.
 - [ScriptForge](https://scriptforgeai.studio): Screenwriting software that keeps long stories consistent.
 - [Emoji Isle](https://emoji-isle.havencommand.com): A free browser multiplayer game about reconnecting a broken island.
-- [Nebula Force](https://nebulaforce.havencommand.com): A gravity glider racing game, free in the browser.
+- [Tilt and Burn](https://tiltandburn.havencommand.com): A gravity glider racing game, free in the browser.
 - [Xibrary](https://xibrary.havencommand.com): A sourcing index AI agents use to find robotics and AI hardware parts.
+- [Xools](https://xools.havencommand.com): Tools for AI agents: 95 tools catalogued, 29 live and callable over REST and MCP.
+- [OneLegUp](https://onelegup.club): A gamer club, with events and community for players.
+- [RTistic Pictures](https://rtisticpictures.com): Film and microdrama production.
 - [TheraScribe](https://www.therascribe.online): Therapy note software in development. The waitlist is open.
-- [OneLegUp](https://onelegup.club): A gamer club.
+- [HowGamersGame](https://howgamersgame.online): A home for hosted games, in development. For now it is for developers who want to host games there.
