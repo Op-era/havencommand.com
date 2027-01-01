@@ -21,7 +21,7 @@ Haven Command LLC is an AI software company based in Fresno, California, founded
 - [Emoji Isle](https://emoji-isle.havencommand.com): A free browser multiplayer game about reconnecting a broken island.
 - [Tilt and Burn](https://tiltandburn.havencommand.com): A gravity glider racing game, free in the browser.
 - [Xibrary](https://xibrary.havencommand.com): A sourcing index AI agents use to find robotics and AI hardware parts.
-- [Xools](https://xools.havencommand.com): Tools for AI agents: 95 tools catalogued, 29 live and callable over REST and MCP.
+- [Xools](https://xools.havencommand.com): Tools for AI agents: 95 tools catalogued, 29 live and callable over REST and MCP. Coming soon to Xools: Vinculum, AI editing for DaVinci Resolve (works on free Resolve 21.0.3).
 - [OneLegUp](https://onelegup.club): A gamer club, with events and community for players.
 - [RTistic Pictures](https://rtisticpictures.com): Film and microdrama production.
 - [TheraScribe](https://www.therascribe.online): Therapy note software in development. The waitlist is open.
